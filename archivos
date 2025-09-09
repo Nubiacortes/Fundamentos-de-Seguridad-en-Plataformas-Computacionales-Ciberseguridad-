@@ -1,0 +1,7 @@
+echo "# Fundamentos-de-Seguridad-en-Plataformas-Computacionales-Ciberseguridad-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Nubiacortes/Fundamentos-de-Seguridad-en-Plataformas-Computacionales-Ciberseguridad-.git
+git push -u origin main
